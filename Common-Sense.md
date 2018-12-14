@@ -10,7 +10,7 @@ import actions
 
 ## TypeScript Propsの型付け
 ```
-interface Props {
+interface ComponentsNameProps {
   this.props: type,
 
   store: type,
